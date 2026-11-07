@@ -1,0 +1,192 @@
+{
+  "title": "AI Valuations Face Another Test as Stocks Fall and Oil Plunges",
+  "date": "2026-11-07",
+  "deck": "U.S. stocks fell during November 2–6 as investors reassessed AI-related valuations, midterm election results and a stronger-than-expected jobs report. Oil prices dropped sharply, while Treasury yields eased despite renewed inflation concerns.",
+  "readTime": "9 min read",
+  "featured": true,
+  "tags": [
+    "Weekly Analysis",
+    "Equities",
+    "Artificial Intelligence",
+    "Federal Reserve",
+    "Employment",
+    "Elections",
+    "Commodities"
+  ],
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7,376.86",
+      "change": "-2.7% wk | Tech weakness outweighed Friday recovery",
+      "tone": "down"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,579.42",
+      "change": "-3.4% wk | AI valuation concerns pressured growth stocks",
+      "tone": "down"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "51,285.73",
+      "change": "-0.9% wk | Held up better than technology-heavy indexes",
+      "tone": "down"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,754.11",
+      "change": "-2.1% wk | Smaller companies also lost ground",
+      "tone": "down"
+    },
+    {
+      "name": "10Y Treasury",
+      "value": "4.86%",
+      "change": "-8 bps wk | Bond demand outweighed Friday rate concerns",
+      "tone": "down"
+    },
+    {
+      "name": "2Y Treasury",
+      "value": "4.51%",
+      "change": "-5 bps wk | Short-term yields declined despite strong payrolls",
+      "tone": "down"
+    },
+    {
+      "name": "WTI Crude",
+      "value": "$90.83/bbl",
+      "change": "-12.8% wk | Diplomatic hopes reduced supply-risk premium",
+      "tone": "down"
+    },
+    {
+      "name": "Brent Crude",
+      "value": "$98.32/bbl",
+      "change": "About -13% wk | Global benchmark fell below $100",
+      "tone": "down"
+    },
+    {
+      "name": "Gold (spot)",
+      "value": "Near $4,067/oz",
+      "change": "Higher wk | Safe-haven demand competed with strong dollar",
+      "tone": "up"
+    }
+  ],
+  "quickTake": [
+    "The S&P 500 fell approximately 2.7%, Nasdaq 3.4%, Dow 0.9%, and Russell 2000 2.1% for the week. Friday’s rebound in technology did not erase the losses.",
+    "Investors continued to question the financial returns on major AI spending programs and the valuations attached to technology shares.",
+    "October nonfarm payrolls rose by 165,000 and unemployment eased to 4.1%, increasing attention on whether the Fed might keep policy restrictive.",
+    "The November 3 midterm election outcome changed expectations for U.S. policy, although specific market effects remain uncertain.",
+    "The 10-year Treasury yield finished at 4.86%, down 8 basis points from October 30; the 2-year ended at 4.51%, down 5 basis points.",
+    "WTI crude settled at $90.83 and Brent at $98.32, both roughly 13% lower for the week as hopes for diplomatic progress reduced the oil risk premium.",
+    "Next week brings October CPI on November 10 and PPI on November 13, key tests of whether inflation pressures are easing."
+  ],
+  "sections": [
+    {
+      "heading": "1. The Week in One Sentence",
+      "body": [
+        "Wall Street finished another difficult week as investors weighed expensive AI investment plans, a strong employment report and changing expectations after the U.S. midterm elections.",
+        "The S&P 500 closed at 7,376.86, down about 2.7% for the week. The Nasdaq lost 3.4%, the Dow declined 0.9% and the Russell 2000 fell 2.1%. Friday brought a partial technology rebound, but the broader weekly trend remained negative.",
+        "The difference between the Nasdaq and Dow suggests that concerns were concentrated most heavily in growth and technology stocks rather than evenly spread across every industry."
+      ],
+      "callout": "My takeaway: market leadership is narrowing as investors demand clearer evidence that AI spending can create lasting profits."
+    },
+    {
+      "heading": "2. AI Spending and Technology Valuations",
+      "body": [
+        "Artificial intelligence remains a major investment theme, but investors are becoming more focused on the cost of building the infrastructure behind it. Data centers, advanced chips and cloud capacity require substantial capital before projects produce revenue.",
+        "When companies spend aggressively, revenue growth alone does not guarantee higher shareholder value. Capital expenditures, operating margins and free cash flow help show whether the investment is financially sustainable.",
+        "This week’s technology weakness showed that even a strong long-term growth story can face sharp market corrections when expectations are high. Friday’s recovery did not fully reverse the week’s losses."
+      ],
+      "callout": "The key question is not simply how fast AI demand grows, but how much cash companies retain after funding that growth."
+    },
+    {
+      "heading": "3. Jobs Data Complicate the Fed Outlook",
+      "body": [
+        "The October U.S. employment report showed payroll growth of 165,000, above expectations near 59,000, while the unemployment rate eased to 4.1%. The figures pointed to a labor market that remained more resilient than many investors expected.",
+        "Stronger hiring can support consumer spending and company revenue. However, it can also make the Federal Reserve less comfortable lowering rates while inflation remains elevated.",
+        "Bond yields initially responded to the employment news, but Treasury yields ended the week below their October 30 levels. This illustrates how labor-market strength and demand for safer assets can pull interest rates in different directions."
+      ],
+      "callout": "A strong jobs report is good news for economic activity, but it may delay relief from high borrowing costs."
+    },
+    {
+      "heading": "4. Treasury Yields and Financing Costs",
+      "body": [
+        "The 10-year Treasury yield ended Friday at approximately 4.86%, compared with 4.94% the prior Friday. The 2-year yield declined from 4.56% to 4.51%.",
+        "Falling yields can provide some relief for borrowers and stock valuations, but yields remain elevated relative to much of the past decade. Financing costs matter especially for companies that depend on refinancing or large investments.",
+        "The 10-year yield also influences mortgage rates and the discount rate investors use when evaluating future corporate earnings. That is why it remains an important number to track alongside the major stock indexes."
+      ]
+    },
+    {
+      "heading": "5. Oil Prices Drop Sharply",
+      "body": [
+        "Energy was one of the week’s largest market stories. WTI crude settled at $90.83 per barrel and Brent at $98.32, representing weekly declines of roughly 13%.",
+        "Reports of renewed U.S.-Iran diplomatic efforts and expectations of reduced supply disruptions helped remove part of the geopolitical risk premium from oil prices. Concerns about demand and supply also weighed on crude.",
+        "Lower oil prices can reduce fuel and transportation expenses for households and businesses. However, the situation remains uncertain because risks to shipping and production have not disappeared."
+      ],
+      "callout": "Cheaper oil could help the inflation outlook, but a lasting decline depends on supply conditions and geopolitical developments."
+    },
+    {
+      "heading": "6. Midterm Elections and Market Expectations",
+      "body": [
+        "The November 3 U.S. midterm elections became another major focus for financial markets. Investors considered how the results could affect fiscal policy, regulation, energy and government spending.",
+        "Political outcomes can change expectations, but the immediate direction of the stock market cannot be explained by election results alone. Earnings, interest rates, employment and investor positioning all contributed to this week’s moves.",
+        "For long-term analysis, I think it is more useful to evaluate specific policy changes and their effects on companies than to assume a political outcome automatically makes stocks rise or fall."
+      ]
+    },
+    {
+      "heading": "7. Gold and Defensive Assets",
+      "body": [
+        "Gold traded near $4,067 per ounce on Friday, after a volatile week influenced by the dollar, Treasury yields and demand for defensive assets. The quoted spot level is approximate because gold trades across venues and time zones.",
+        "Gold does not pay interest, so higher real yields can make it less attractive relative to bonds. At the same time, market uncertainty can increase interest in gold as a store of value.",
+        "The competing forces help explain why gold does not always move in the opposite direction of stocks on every trading day."
+      ]
+    },
+    {
+      "heading": "8. What I Am Watching Next Week",
+      "body": [
+        "Tuesday, November 10: October Consumer Price Index and real earnings data are scheduled for release. Headline and core CPI will be important for judging whether inflation is moving closer to the Fed’s target.",
+        "Wednesday, November 11: Veterans Day. Treasury-market and government schedules can differ from regular equity-market hours, so investors should check market calendars.",
+        "Friday, November 13: October Producer Price Index is scheduled for release. PPI can provide clues about cost pressure on businesses and whether inflation may reach consumers.",
+        "Throughout the week: I will watch whether technology shares stabilize, whether oil remains below $100, and whether Treasury yields respond to the new inflation data."
+      ],
+      "callout": "Next week’s CPI and PPI reports could determine whether markets focus more on easing energy costs or persistent underlying inflation."
+    },
+    {
+      "heading": "Bottom Line",
+      "body": [
+        "The week ending November 6 showed that financial markets are still balancing long-term AI growth opportunities against short-term valuation and financing risks. Major stock indexes declined despite a partial rebound on Friday.",
+        "A stronger-than-expected jobs report complicated the interest-rate outlook, while a sharp decline in oil offered potential relief for future inflation. Midterm election results added another source of uncertainty, but they should not be treated as the sole explanation for market moves.",
+        "My focus going forward is on the relationship between corporate cash flow, inflation and borrowing costs. The companies that can demonstrate durable profits without relying on excessive spending may be better positioned if volatility continues."
+      ],
+      "callout": "My final takeaway: strong business fundamentals and disciplined investment matter most when market expectations are high."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press — Major U.S. stock indexes, November 6, 2026",
+      "url": "https://apnews.com/article/806f71d95105bc7efbc760b194dd8cad"
+    },
+    {
+      "label": "U.S. Treasury — Daily par yield curve rates",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+    },
+    {
+      "label": "Reuters — Oil prices and U.S.-Iran developments, November 6",
+      "url": "https://www.reuters.com/business/energy/oil-set-sharp-weekly-drop-middle-east-supply-concerns-provide-floor-2026-11-06/"
+    },
+    {
+      "label": "Reuters — Gold and U.S. employment data, November 6",
+      "url": "https://www.reuters.com/world/india/gold-eases-inflation-worries-higher-oil-us-payrolls-data-focus-2026-11-06/"
+    },
+    {
+      "label": "Bureau of Labor Statistics — 2026 release schedule",
+      "url": "https://www.bls.gov/schedule/2026/home.htm"
+    },
+    {
+      "label": "Federal Reserve — Selected interest rates",
+      "url": "https://www.federalreserve.gov/releases/h15/"
+    },
+    {
+      "label": "Wall Street Journal — Treasury yields and October jobs report",
+      "url": "https://www.wsj.com/finance/jgb-yields-fall-as-stock-markets-drop-sharply-8f5fbed1"
+    }
+  ]
+}
