@@ -1,0 +1,230 @@
+{
+  "title": "Wall Street Rebounds, but 5% Treasury Yields Put AI Valuations Back to the Test",
+  "date": "2026-11-14",
+  "deck": "Stocks snapped a multiweek losing streak even as inflation pushed Treasury yields higher. Strong AI infrastructure earnings contrasted with leadership turmoil at Nvidia, while crude oil and gold fell over the week.",
+  "readTime": "7 min read",
+  "featured": true,
+  "tags": [
+    "Weekly Analysis",
+    "Equities",
+    "Inflation",
+    "Federal Reserve",
+    "Artificial Intelligence",
+    "Corporate Earnings",
+    "Commodities"
+  ],
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7,561.67",
+      "change": "+2.5% wk | Rebound",
+      "tone": "up"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,136.27",
+      "change": "+2.3% wk | Tech volatility",
+      "tone": "up"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "52,347.55",
+      "change": "+2.1% wk",
+      "tone": "up"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,790.49",
+      "change": "+1.3% wk",
+      "tone": "up"
+    },
+    {
+      "name": "10Y Treasury",
+      "value": "5.15%",
+      "change": "+29 bps wk",
+      "tone": "up"
+    },
+    {
+      "name": "2Y Treasury",
+      "value": "4.88%",
+      "change": "+37 bps wk",
+      "tone": "up"
+    },
+    {
+      "name": "WTI Crude",
+      "value": "$88.56/bbl",
+      "change": "Approx. -2.5% wk",
+      "tone": "down"
+    },
+    {
+      "name": "Brent Crude",
+      "value": "$95.84/bbl",
+      "change": "Approx. -2.5% wk",
+      "tone": "down"
+    },
+    {
+      "name": "Gold Futures (Dec)",
+      "value": "$3,886.30/oz",
+      "change": "-4.6% wk",
+      "tone": "down"
+    }
+  ],
+  "quickTake": [
+    "All four major U.S. equity benchmarks gained over the week, despite renewed weakness in technology on Friday.",
+    "October consumer prices increased 0.4% month over month, while core CPI increased 0.3%.",
+    "Producer prices rose 0.3% in October, but annual producer inflation reached 6.5%.",
+    "The Treasury curve repriced sharply upward, with the two-year yield rising 37 basis points and the ten-year rising 29.",
+    "Cisco and Applied Materials reported strong results, providing evidence of continued demand for AI infrastructure.",
+    "CoreWeave raised its revenue outlook while projecting capital spending far above annual revenue, highlighting financing risk.",
+    "Oil declined for a second consecutive week, while December gold futures lost approximately 4.6%.",
+    "Nvidia earnings, major retailer results and the Federal Reserve meeting minutes are next week’s key tests."
+  ],
+  "sections": [
+    {
+      "heading": "1. A rebound with an important warning",
+      "body": [
+        "The trading week of November 9–13 ended with a recovery across large and small companies. The rebound is encouraging after several difficult weeks, but Friday’s reversal in technology shows that confidence remains fragile. A positive weekly return is not necessarily evidence that the conditions behind an earlier selloff have disappeared.",
+        "The unusual feature of this week was the simultaneous rise in equities and government borrowing costs. Normally, an increase in the discount rate reduces the present value of future earnings. Stronger earnings expectations can offset that effect, but only if the improvement is large enough.",
+        "I am therefore watching whether the recovery extends beyond a short-term bounce. Broader participation and sustainable earnings growth would make a stronger case for a lasting recovery than a few sessions of rising prices."
+      ],
+      "callout": "The market recovered, but the cost of capital became less favorable."
+    },
+    {
+      "heading": "2. Consumer inflation remains a challenge",
+      "body": [
+        "The November 10 CPI release showed a 0.4% seasonally adjusted increase in October, compared with 0.6% in September. Core CPI, excluding food and energy, advanced 0.3%. Food rose 0.5%, shelter 0.3%, and energy 0.7%. The monthly headline reading exceeded the 0.3% consensus reported by Reuters.",
+        "One important statistical limitation is that the BLS did not publish the normal October year-over-year CPI comparison because the October 2025 data were missing during the government shutdown. An estimate of annual inflation should not be presented as an official reading.",
+        "Slower monthly headline inflation is welcome, but it does not mean prices are falling. Persistent increases in essential household expenses can reduce the amount consumers have available for discretionary purchases. Core inflation also suggests that the problem is not limited to fuel."
+      ],
+      "callout": "Disinflation is a slowing rate of price increases, not a reduction in the price level."
+    },
+    {
+      "heading": "3. Producer inflation and corporate margins",
+      "body": [
+        "Friday’s producer price release showed a 0.3% monthly gain, below the 0.4% consensus, following a revised 1.4% increase in September. Final-demand prices were 6.5% higher than a year earlier.",
+        "A softer monthly number may reduce fears of an aggressive policy response, but the annual figure still indicates material upstream inflation. Companies facing rising costs may increase selling prices, accept lower margins, or seek productivity improvements. Their ability to choose among those options depends on competition and customer demand.",
+        "PPI and CPI measure different transactions, so producer inflation does not pass through to consumers mechanically. I will look for evidence in upcoming company guidance rather than assume every increase in wholesale prices will reach households."
+      ],
+      "callout": "Pricing power matters when costs rise."
+    },
+    {
+      "heading": "4. The bond market sends a different signal",
+      "body": [
+        "Official Treasury par yields ended Friday at 4.88% for two years and 5.15% for ten years, versus 4.51% and 4.86% on November 6. The two-year yield rose more sharply, narrowing the ten-year minus two-year spread from 35 to 27 basis points.",
+        "Higher short-term yields are consistent with a repricing of the expected policy path. The ten-year yield also affects the benchmark used to evaluate longer-term investments. A higher risk-free rate can make bonds more competitive with equities, particularly companies whose profits are expected far into the future.",
+        "CME reported on Friday that markets assigned a 91.7% probability to a quarter-point December Fed increase. This is an implied market probability, not a policy announcement. Stronger inflation or weaker economic data could change it quickly."
+      ],
+      "callout": "A rally in stocks does not cancel out the warning from higher yields."
+    },
+    {
+      "heading": "5. AI infrastructure: real demand, different economics",
+      "body": [
+        "Cisco reported fiscal first-quarter revenue of $18.5 billion, up 24% from a year earlier, and GAAP earnings of $1.14 per share. Its fiscal 2027 revenue outlook increased to $74.8–75.8 billion, including an expected $9 billion in hyperscaler AI infrastructure revenue.",
+        "Applied Materials generated quarterly revenue of $10.41 billion, up 53%, and adjusted earnings of $4.16 per share. Quarterly operating cash flow reached $3.30 billion. These results illustrate how semiconductor manufacturing equipment suppliers can benefit from increased computing investment.",
+        "CoreWeave increased its 2026 revenue outlook to $13.0–13.3 billion while forecasting capital expenditures of $37–39 billion. Fourth-quarter interest expense is expected to reach $1.05–1.15 billion. Those figures demonstrate how different the economics of building infrastructure can be from supplying it.",
+        "My focus is the relationship between operating cash generation, reinvestment and financing costs. Revenue growth alone cannot establish whether an investment creates value. The distinction becomes especially relevant when interest rates rise."
+      ],
+      "callout": "AI demand can be strong even when some AI business models face financing pressure."
+    },
+    {
+      "heading": "6. Nvidia and concentration risk",
+      "body": [
+        "Associated Press reporting linked Friday’s technology weakness to the fallout from Nvidia CEO Jensen Huang’s resignation on Thursday. The news introduced leadership uncertainty at a company central to the AI infrastructure investment cycle.",
+        "The issue extends beyond one stock. When a large company has substantial index influence and many suppliers and customers depend on its products, developments at that company can affect expectations across the wider market. Diversification across businesses is not always the same as diversification across economic exposures.",
+        "Next week’s earnings will offer a chance to evaluate demand, margins, product execution and management’s outlook. Until then, it is important to distinguish reported leadership changes from speculation about their longer-term impact."
+      ],
+      "callout": "Strong industry demand does not eliminate company-specific risk."
+    },
+    {
+      "heading": "7. Commodities: oil and gold move lower",
+      "body": [
+        "Reuters reported Friday settlements of $88.56 per barrel for WTI and $95.84 for Brent, with both losing approximately 2.5% during the week. Signs of excess supply and weaker demand weighed on prices, even as Middle East shipping risks remained a concern.",
+        "December gold futures settled at $3,886.30 per ounce, compared with $4,074.90 on November 6, a calculated decline of 4.63%. This is a comparison of the same delivery month rather than a mixture of spot quotes and futures prices.",
+        "Lower oil prices could eventually ease transportation and production costs if the decline persists. Gold’s weakness is consistent with rising interest rates increasing the opportunity cost of holding an asset that does not pay interest. Neither relationship guarantees what prices will do next."
+      ],
+      "callout": "Oil’s decline may help inflation later, but higher yields are already changing asset valuations."
+    },
+    {
+      "heading": "8. What I am watching next week: November 16–20",
+      "body": [
+        "Monday: Fed Chair Kevin Warsh is expected to speak. I will watch for how he describes inflation persistence and the risks of tighter policy.",
+        "Tuesday: Nvidia is scheduled to report after the close. Home Depot earnings and U.S. retail sales are also on the calendar. Together these events offer a view of AI investment and household demand.",
+        "Wednesday: The October FOMC minutes are scheduled for release. The discussion may reveal how policymakers weighed inflation risks against the employment outlook.",
+        "Thursday: Walmart is scheduled to report. Its sales trends, margins and management commentary may provide useful evidence about how households respond to higher prices.",
+        "Across the week, I will track whether Treasury yields remain above recent levels and whether strong company results can sustain the equity rebound. Release dates may change."
+      ],
+      "callout": "The next test is whether earnings and consumer demand can support valuations in a higher-rate environment."
+    },
+    {
+      "heading": "Bottom Line",
+      "body": [
+        "This week demonstrates why I prefer to evaluate markets through multiple lenses. The equity rebound is positive, but the bond market, inflation data and commodity performance present a more complicated picture.",
+        "AI infrastructure suppliers are demonstrating significant growth. At the same time, financing-intensive businesses must prove they can convert demand into durable cash generation. Higher discount rates make this distinction more important.",
+        "My takeaway is to separate improving business fundamentals from improving market sentiment. A sustained recovery would be more convincing if corporate cash flows remain resilient, inflation pressure eases and investor confidence broadens."
+      ],
+      "callout": "Growth creates value when the returns exceed the cost of financing it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Associated Press — November 13 equity closes and weekly changes",
+      "url": "https://www.nhregister.com/business/article/how-major-us-stock-indexes-fared-friday-11-13-2026-22529691.php"
+    },
+    {
+      "label": "BLS — October CPI",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm"
+    },
+    {
+      "label": "Reuters — CPI expectations and gold",
+      "url": "https://www.reuters.com/world/india/gold-edges-lower-focus-shifts-us-inflation-data-2026-11-10/"
+    },
+    {
+      "label": "BLS — October PPI",
+      "url": "https://www.bls.gov/news.release/archives/ppi_11132026.htm"
+    },
+    {
+      "label": "Reuters — Producer inflation",
+      "url": "https://www.reuters.com/business/us-producer-prices-rise-further-october-2026-11-13/"
+    },
+    {
+      "label": "U.S. Treasury — November daily par yields",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve"
+    },
+    {
+      "label": "Cisco — Fiscal Q1 results",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html"
+    },
+    {
+      "label": "Applied Materials — Fiscal Q4 results",
+      "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/111226-applied-materials-announces-fourth-qtr-fiscal-year-end-2026-results.html"
+    },
+    {
+      "label": "CoreWeave — Q3 results",
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+    },
+    {
+      "label": "Reuters — November 13 oil settlements",
+      "url": "https://www.reuters.com/business/energy/oil-prices-set-second-weekly-decline-trump-stay-with-iran-blockade-2026-11-13/"
+    },
+    {
+      "label": "Reuters — November 13 gold settlement",
+      "url": "https://www.reuters.com/world/india/gold-rises-bargain-hunting-heads-weekly-decline-2026-11-13/"
+    },
+    {
+      "label": "Reuters via MarketScreener — November 6 gold settlement",
+      "url": "https://ca.marketscreener.com/news/gold-drops-but-stays-on-track-for-best-week-in-over-two-months-ce785fd2d980f622"
+    },
+    {
+      "label": "CME Group — FedWatch and next-week outlook",
+      "url": "https://www.cmegroup.com/videos/2026/11/13/90-1b-earnings-and-fomc-minutes-headline-the-week-11-13-26.html"
+    },
+    {
+      "label": "The Guardian — CPI annual comparison limitation",
+      "url": "https://www.theguardian.com/business/2026/nov/10/october-inflation-report"
+    },
+    {
+      "label": "ATLAS — Next-week earnings calendar",
+      "url": "https://www.atlas-stocks.com/calendar/earnings/week/2026-W47"
+    }
+  ]
+}
