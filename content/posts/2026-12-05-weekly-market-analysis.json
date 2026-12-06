@@ -1,0 +1,232 @@
+{
+  "title": "AI Stocks Reverse Course as Payrolls Fall Ahead of the December Fed Meeting",
+  "date": "2026-12-05",
+  "deck": "A Friday technology selloff erased most of the week’s equity gains as an unexpected decline in payrolls complicated the Federal Reserve outlook. Software and semiconductor earnings highlighted contrasting paths to AI profitability.",
+  "readTime": "7 min read",
+  "featured": true,
+  "tags": [
+    "Weekly Analysis",
+    "Equities",
+    "Artificial Intelligence",
+    "Employment",
+    "Federal Reserve",
+    "Corporate Earnings",
+    "Commodities"
+  ],
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7,297.07",
+      "change": "-0.006% wk (Nov 27: 7,297.49)",
+      "tone": "down"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,186.78",
+      "change": "+0.24% wk (Nov 27: 24,129.50)",
+      "tone": "up"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "50,760.79",
+      "change": "-0.03% wk (Nov 27: 50,774.94)",
+      "tone": "down"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,772.90",
+      "change": "+0.82% wk (Nov 27: 2,750.29)",
+      "tone": "up"
+    },
+    {
+      "name": "2Y Treasury",
+      "value": "4.804%",
+      "change": "Weekly change not verified on identical quote basis",
+      "tone": "up"
+    },
+    {
+      "name": "10Y Treasury",
+      "value": "5.021%",
+      "change": "Weekly change not verified on identical quote basis",
+      "tone": "up"
+    },
+    {
+      "name": "WTI Crude (Jan 2027)",
+      "value": "$83.15/bbl",
+      "change": "+0.08% wk (Nov 27: $83.08; reported settlement)",
+      "tone": "up"
+    },
+    {
+      "name": "Brent Crude (Feb 2027)",
+      "value": "$91.63/bbl",
+      "change": "Comparable Nov 27 settlement unavailable; rollover excluded",
+      "tone": "down"
+    },
+    {
+      "name": "Gold Futures (Dec 2026)",
+      "value": "$3,756.40/oz",
+      "change": "+3.2% reported weekly; prior same-contract settlement not independently confirmed",
+      "tone": "up"
+    }
+  ],
+  "quickTake": [
+    "The S&P 500 and Dow were nearly flat for the week; the Nasdaq gained 0.24% and Russell 2000 gained 0.82%.",
+    "November payrolls declined by 6,000 and unemployment fell to 4.0%.",
+    "October job openings reached 7.74 million; ADP reported 76,000 private jobs added in November.",
+    "ISM manufacturing and services remained in expansion territory.",
+    "Salesforce and Snowflake received contrasting market reactions; Marvell reported strong infrastructure growth.",
+    "The December 9 Fed decision precedes the December 10 CPI release.",
+    "Some bond and commodity weekly comparisons remain unverified and are explicitly flagged."
+  ],
+  "sections": [
+    {
+      "heading": "1. A fragile rebound meets renewed AI selling",
+      "body": [
+        "The first trading week of December ended with a sharp reversal on Friday. The S&P 500 and Dow finished almost unchanged from November 27, while the Nasdaq and Russell 2000 retained modest gains. Friday alone saw the Nasdaq decline 2.4%, compared with a 0.2% decline for the Russell 2000.",
+        "The divergence illustrates the importance of index composition. A handful of large technology companies can dominate capitalization-weighted benchmarks even when other stocks are comparatively resilient. The weekly figures are price returns, not total returns."
+      ],
+      "callout": "A flat headline index can conceal substantial differences in performance beneath the surface."
+    },
+    {
+      "heading": "2. November employment disappoints",
+      "body": [
+        "Reuters reported that November payrolls fell by 6,000 against expectations for an increase of 90,000. Revisions reduced the combined September and October gains by 78,000. Unemployment declined from 4.1% to 4.0% as labor-force participation weakened.",
+        "The payroll and unemployment measures come from different surveys, so a decline in both employment growth and unemployment is not necessarily contradictory. A smaller labor force can lower the unemployment rate without indicating stronger hiring."
+      ],
+      "callout": "The employment report weakens the case for aggressive monetary tightening, but does not establish that a recession has begun."
+    },
+    {
+      "heading": "3. Labor demand and business activity send mixed signals",
+      "body": [
+        "TD Economics reported October job openings of 7.74 million, compared with 7.53 million previously, and November ADP private employment growth of 76,000. These figures measure different populations and periods from the official payroll report.",
+        "ISM manufacturing registered 55.4 in November, slightly below 55.5 in October. Services rose to 55.8 from 54.5, with new orders at 61.9 and employment at 48.9. Readings above 50 indicate expansion in the survey measure.",
+        "The services employment component suggests that businesses can report stronger demand without expanding staffing at the same pace. Productivity, hiring caution and changing industry composition are possible explanations, not proven causes."
+      ],
+      "callout": "Economic activity and hiring are not moving in lockstep."
+    },
+    {
+      "heading": "4. Salesforce and Snowflake: different AI monetization stories",
+      "body": [
+        "Salesforce reported fiscal third-quarter revenue of $11.6 billion, up 13%, including $470 million from Informatica. Its GAAP operating margin was 22.8%. Management projected fourth-quarter revenue growth of 8% to 10%, and Reuters reported a negative share-price reaction to the outlook.",
+        "Snowflake reported $1.74 billion in total revenue, up 43%, and product revenue of $1.68 billion, up 45%. Its net revenue retention rate was 129%. Reuters reported a positive market reaction, contrasting with Salesforce.",
+        "The comparison is not a direct valuation ranking: the businesses differ in scale, profitability and revenue models. Investors need to assess incremental AI revenue against computing costs, customer acquisition costs and dilution."
+      ],
+      "callout": "AI adoption is not the same as profitable AI monetization."
+    },
+    {
+      "heading": "5. Marvell and semiconductor infrastructure",
+      "body": [
+        "Marvell reported quarterly revenue of $3.155 billion, up 52% from a year earlier, and operating cash flow of $775.5 million. Its next-quarter revenue outlook centered on $3.9 billion.",
+        "The results provide evidence of continued infrastructure demand, but semiconductor suppliers remain exposed to concentrated customers and capital-spending cycles. Strong sales today do not eliminate the risk that customers slow investment later.",
+        "Friday’s broad AI-related selling illustrates how expectations about future returns can outweigh favorable recent operating results."
+      ],
+      "callout": "Revenue growth, margins and cash conversion must be evaluated together."
+    },
+    {
+      "heading": "6. Retail earnings and household demand",
+      "body": [
+        "Kroger reported identical sales excluding fuel growth of just 0.1%, alongside adjusted earnings per share of $1.23 versus $1.05 a year earlier. It raised its annual adjusted earnings guidance.",
+        "This combination suggests that earnings improvement can come from operating efficiency rather than rapid sales growth. Grocery results are useful for understanding essential spending, but they should not be treated as a comprehensive measure of holiday consumption.",
+        "Dollar General was on the earnings calendar, but its actual results were not independently confirmed for this edition and are excluded."
+      ],
+      "callout": "Retail profitability and household demand are related but distinct indicators."
+    },
+    {
+      "heading": "7. Bonds and commodities",
+      "body": [
+        "The Wall Street Journal reported Friday market yields of 4.804% for two-year Treasuries and 5.021% for ten-year Treasuries, both higher over the week despite easing after the jobs release. November 27 published par yields were 4.69% and 4.94%, respectively; these are not directly comparable to the Friday market quotes, so exact weekly basis-point changes are withheld.",
+        "January WTI settled at a reported $83.15 versus $83.08 on November 27, a gain of approximately 0.08%. February Brent settled at $91.63. The prior front-month Brent quote was for January delivery, so its apparent weekly decline is not a valid same-contract return.",
+        "December gold settled at $3,756.40 according to MarketWatch. The Wall Street Journal reported a 3.2% weekly gold gain, but the exact prior settlement for the same delivery month was not independently confirmed. A different published gold quote is not substituted."
+      ],
+      "callout": "Contract rolls and differences in observation times can distort comparisons."
+    },
+    {
+      "heading": "8. The Fed and inflation: December 7–11 outlook",
+      "body": [
+        "The December 8–9 Federal Reserve meeting is the central policy event. The Wall Street Journal reported that markets continued to anticipate a quarter-point increase after Friday’s employment release, although the weak labor data complicated the outlook for subsequent tightening. This is an expectation, not a decision.",
+        "The November CPI report is scheduled for December 10 at 8:30 a.m. ET, after the Fed meeting. The December 8 revised productivity and costs release may also inform the discussion of inflation pressures.",
+        "The sequence matters: investors will first evaluate the policy decision and guidance, then reassess the outlook when inflation data arrive. A weak employment report and persistent inflation could leave policymakers facing competing risks."
+      ],
+      "callout": "Watch the policy guidance as closely as the rate decision itself."
+    },
+    {
+      "heading": "9. Bottom line and data methodology",
+      "body": [
+        "This week combined renewed AI valuation pressure with evidence of slower hiring and continued expansion in business surveys. The central question is whether corporate cash generation can justify investment expectations while financing costs remain elevated.",
+        "The equity comparison uses AP closing levels and weekly point changes to reconstruct November 27 bases. Treasury market quotes are explicitly distinguished from official par yields. Commodity returns are withheld or qualified where comparable settlements could not be established. WTI settlement reports differ slightly across providers; the EnergyNow contract-specific figure is used.",
+        "All figures reflect information available by December 5. No future policy outcomes or inflation releases are presented as known."
+      ],
+      "callout": "Financial discipline and careful data comparison matter most when market narratives change quickly."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP — December 4 equity closes",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "label": "AP via Yahoo — weekly point changes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+    },
+    {
+      "label": "Reuters — November employment",
+      "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
+    },
+    {
+      "label": "TD Economics — weekly economic releases",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-04/recent.htm"
+    },
+    {
+      "label": "ISM — November services and manufacturing comparison",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/?d=20261203"
+    },
+    {
+      "label": "Salesforce — SEC earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+    },
+    {
+      "label": "Snowflake — SEC earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm"
+    },
+    {
+      "label": "Reuters — software earnings reactions",
+      "url": "https://www.reuters.com/business/salesforce-tumbles-snowflake-surges-investors-weigh-ai-payoffs-2026-12-03/"
+    },
+    {
+      "label": "Marvell — earnings filing",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm"
+    },
+    {
+      "label": "Kroger — earnings release",
+      "url": "https://www.thekrogerco.com/ir-feed-item/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026/"
+    },
+    {
+      "label": "WSJ — Treasury yields",
+      "url": "https://www.wsj.com/finance/jgb-yields-rise-ahead-of-u-s-jobs-data-8ac2e1ae"
+    },
+    {
+      "label": "Treasury par yield history via PreBreakout",
+      "url": "https://prebreakout.com/markets/us-treasury-yields/"
+    },
+    {
+      "label": "EnergyNow — contract-specific oil settlements",
+      "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    },
+    {
+      "label": "MarketWatch — December gold settlement",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/gold-climbs-into-positive-territory-on-the-day-as-selloff-in-stocks-broadens-out-sSRV0FSULFbstD6430U2"
+    },
+    {
+      "label": "WSJ — gold weekly performance",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468"
+    },
+    {
+      "label": "BLS — release calendar",
+      "url": "https://www.bls.gov/schedule/2026/"
+    },
+    {
+      "label": "Reuters — week ahead",
+      "url": "https://www.reuters.com/business/finance/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets-rebound-2026-12-04/"
+    }
+  ]
+}
