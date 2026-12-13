@@ -1,0 +1,262 @@
+{
+  "title": "Wall Street Slides as the Fed Raises Rates and AI Investment Faces a New Test",
+  "date": "2026-12-12",
+  "deck": "Stocks fell across the board during December 7–11 as tighter monetary policy and AI financing concerns overshadowed softer headline inflation. Treasury yields and crude oil declined, while investors turned toward upcoming earnings and economic releases.",
+  "readTime": "8 min read",
+  "featured": true,
+  "tags": [
+    "Weekly Analysis",
+    "Equities",
+    "Federal Reserve",
+    "Inflation",
+    "Artificial Intelligence",
+    "Corporate Earnings",
+    "Commodities"
+  ],
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7,066.17",
+      "change": "-3.16% wk | Dec. 4: 7,297.07",
+      "tone": "down"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,587.96",
+      "change": "-2.48% wk | Dec. 4: 24,186.78",
+      "tone": "down"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "48,993.88",
+      "change": "-3.48% wk | Dec. 4: 50,760.79",
+      "tone": "down"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,646.16",
+      "change": "-4.57% wk | Dec. 4: 2,772.90",
+      "tone": "down"
+    },
+    {
+      "name": "2Y Treasury",
+      "value": "4.74%",
+      "change": "-5 bps wk | Dec. 4: 4.79%",
+      "tone": "down"
+    },
+    {
+      "name": "10Y Treasury",
+      "value": "4.88%",
+      "change": "-13 bps wk | Dec. 4: 5.01%",
+      "tone": "down"
+    },
+    {
+      "name": "WTI Crude (Jan.)",
+      "value": "$77.20/bbl",
+      "change": "-7.16% wk | Dec. 4: $83.15",
+      "tone": "down"
+    },
+    {
+      "name": "Brent Crude (Feb.)",
+      "value": "$84.77/bbl",
+      "change": "-7.49% wk | Dec. 4: $91.63",
+      "tone": "down"
+    },
+    {
+      "name": "Gold Futures (Dec.)",
+      "value": "$3,720.60/oz",
+      "change": "-0.95% wk | reported same-contract return",
+      "tone": "down"
+    }
+  ],
+  "quickTake": [
+    "All four major equity benchmarks fell; the Russell 2000 was the weakest.",
+    "The Fed raised its target to 4.00%–4.25% and projected a higher 2027 policy path.",
+    "November CPI fell 0.1% monthly but rose 3.7% annually.",
+    "Third-quarter productivity grew at a 4.9% annualized rate.",
+    "Treasury par yields declined despite the policy hike.",
+    "Oil fell roughly 7% and December gold lost 0.95%.",
+    "Oracle, Micron, producer prices and retail sales headline next week."
+  ],
+  "sections": [
+    {
+      "heading": "1. A difficult week for risk assets",
+      "body": [
+        "Friday’s partial recovery could not undo the week’s losses. All four major equity benchmarks fell, with smaller companies suffering the largest percentage decline. The S&P 500 ended at 7,066.17, compared with 7,297.07 a week earlier. The Nasdaq finished at 23,587.96, the Dow at 48,993.88 and the Russell 2000 at 2,646.16.",
+        "The breadth of the losses matters. Smaller businesses often face more expensive financing and have less flexibility than large corporations when credit conditions tighten. Their underperformance suggests that investors were reassessing more than just the outlook for semiconductor companies."
+      ],
+      "callout": "A rebound in a single session is not necessarily evidence that the underlying risks have disappeared."
+    },
+    {
+      "heading": "2. The Fed raises rates unanimously",
+      "body": [
+        "On December 9, the Federal Reserve increased its policy target by 25 basis points to 4.00%–4.25%, with all 12 voting members supporting the decision. The statement emphasized persistent inflation alongside resilient demand and investment.",
+        "Chair Kevin Warsh’s opening remarks also highlighted the prospect of tightening abroad. The policy challenge is to restrain inflation without unnecessarily weakening productive investment or employment. A higher policy rate can transmit through borrowing costs, credit availability and the discount rates used to value future corporate earnings."
+      ],
+      "callout": "The Fed is prioritizing price stability even as financial markets become more volatile."
+    },
+    {
+      "heading": "3. The dot plot changes the 2027 outlook",
+      "body": [
+        "The December projections put the median year-end federal funds rate at 4.6% for 2027, compared with 4.1% in September. The new median implies approximately two additional quarter-point increases from the current target midpoint. The 2028 and 2029 medians are 4.1% and 3.6%, respectively.",
+        "Officials also raised their median 2027 core PCE inflation forecast from 2.5% to 2.7%. These projections represent individual assessments of appropriate policy, not a binding schedule of future decisions. A sustained improvement in inflation or a deterioration in employment could change that path."
+      ],
+      "callout": "The important shift is the expected duration of restrictive policy, not simply Wednesday’s increase."
+    },
+    {
+      "heading": "4. Inflation cools at the headline level",
+      "body": [
+        "The December 10 BLS report showed November CPI declining 0.1% from October on a seasonally adjusted basis, while annual inflation was 3.7%. Gasoline fell 8.6% during the month and energy declined 4.6%. Food prices, by contrast, rose 0.5%.",
+        "Core CPI increased 0.2% monthly and 2.9% annually, according to Reuters. The figures illustrate why a decline in the headline index is not equivalent to broad deflation. Lower energy costs help household purchasing power, but persistent underlying inflation may still constrain monetary policy. The Fed targets PCE inflation rather than CPI."
+      ],
+      "callout": "One favorable monthly headline reading is encouraging, but the composition of inflation matters."
+    },
+    {
+      "heading": "5. Trade, productivity and the labor market",
+      "body": [
+        "TD Economics reported that the October trade deficit widened to $120.3 billion from $104.5 billion. A larger deficit can weigh on GDP through net exports, although the underlying import and export mix matters for interpreting domestic demand.",
+        "The revised BLS productivity report showed nonfarm business output per hour growing at a 4.9% annualized rate in the third quarter. Unit labor costs declined at a 2.0% annualized rate, according to TD Economics. Stronger productivity can support margins and real wages without necessarily creating equivalent inflation pressure.",
+        "Initial unemployment claims rose to 193,000 for the week ending December 5, versus 181,000 previously. Weekly claims are volatile and should be evaluated alongside payrolls, continuing claims and hiring trends."
+      ],
+      "callout": "Productivity offers a potential counterweight to inflation, but it does not eliminate labor-market risks."
+    },
+    {
+      "heading": "6. Corporate earnings: software, chips and retail",
+      "body": [
+        "Adobe reported fourth-quarter revenue of $6.87 billion, up 11% year over year, and operating cash flow of $2.80 billion. Its annual AI-first revenue exceeded $450 million. The results provide an example of how software companies can measure AI monetization rather than relying exclusively on adoption statistics.",
+        "Broadcom filed its fiscal fourth-quarter earnings announcement on December 9 and declared a quarterly dividend of $0.72 per share. Detailed revenue and guidance figures were not independently confirmed for this edition and are therefore omitted. Its custom silicon and networking businesses remain important indicators of infrastructure demand.",
+        "Costco reported fiscal first-quarter net sales of $74.36 billion, an increase of 12.7%. Comparable sales rose 7.7% excluding gasoline-price and currency effects. The adjusted measure helps distinguish underlying retail performance from changes in fuel prices and exchange rates."
+      ],
+      "callout": "Revenue quality, margins and cash generation are more useful than a single headline growth rate."
+    },
+    {
+      "heading": "7. AI valuations face a financing test",
+      "body": [
+        "The reported pause in construction of an Nscale data-center project added to concerns about the timing and financing of AI infrastructure. Reuters reported that chip shares recovered on Friday, but the broader technology market remained under pressure for the week.",
+        "The financial distinction is between demand for computing capacity and the return earned on the capital required to supply it. A project can generate substantial revenue while still delivering disappointing returns if utilization is low, equipment depreciates rapidly or financing costs rise.",
+        "Useful measures include free cash flow after capital expenditure, interest coverage, contracted backlog and return on invested capital. Higher discount rates also reduce the present value of distant earnings, making optimistic growth assumptions more sensitive to disappointment."
+      ],
+      "callout": "The AI investment thesis increasingly depends on demonstrated economics rather than the size of announced projects."
+    },
+    {
+      "heading": "8. Treasury yields decline despite the hike",
+      "body": [
+        "Official Treasury par yields show the two-year falling from 4.79% on December 4 to 4.74% on December 11. The ten-year declined from 5.01% to 4.88%. The spread narrowed from 22 to 14 basis points.",
+        "This is not a contradiction: the Fed controls a short-term policy target, while Treasury yields incorporate expectations for future rates, inflation and risk premiums. Demand for government bonds during equity-market stress can also push yields lower."
+      ],
+      "callout": "A policy hike and falling longer-term yields can coexist when investors reassess growth and risk."
+    },
+    {
+      "heading": "9. Oil and gold retreat",
+      "body": [
+        "WTI settled at $77.20 per barrel and Brent at $84.77. Compared with December 4 reference prices of $83.15 and $91.63, the declines were 7.16% and 7.49%. The Wall Street Journal reported rounded weekly losses of 7.2% and 7.5%, respectively. Easing geopolitical risk premiums and expectations of adequate supply contributed to the decline.",
+        "Lower crude prices could ease transportation and input costs if sustained, although energy producers may experience weaker realized prices. December COMEX gold settled at $3,720.60 per ounce, with a reported weekly loss of 0.95%. Expectations of restrictive policy can increase the opportunity cost of holding bullion.",
+        "Oil comparisons use January WTI and February Brent reference contracts; the current settlement report does not independently label delivery months, so contract continuity is inferred from the benchmark reporting and matching rounded returns. Gold uses the reported December-contract weekly return; the exact December 4 settlement was not separately verified."
+      ],
+      "callout": "Commodity prices respond to supply, financing conditions and risk premiums, not simply the direction of stocks."
+    },
+    {
+      "heading": "10. The week ahead: December 14–18",
+      "body": [
+        "Monday: Oracle’s scheduled earnings will offer a test of cloud demand and data-center funding. Tuesday: November producer prices and the Empire State manufacturing survey will provide additional evidence on costs and activity.",
+        "Wednesday: November retail sales, industrial production and preliminary business surveys are expected to provide a broader picture of demand. Thursday: import prices, weekly unemployment claims and housing data are scheduled, alongside earnings from Micron and Nike. Senate testimony on export controls may also affect semiconductor sentiment.",
+        "Friday: consumer sentiment and quarterly derivatives expiration are potential sources of volatility. Release dates can change. The key questions are whether consumer demand remains durable and whether AI-related earnings support the capital spending already committed."
+      ],
+      "callout": "Watch cash flow, inflation breadth and credit conditions rather than interpreting every market bounce as a trend reversal."
+    },
+    {
+      "heading": "Bottom Line",
+      "body": [
+        "The week exposed the tension between restrictive monetary policy and ambitious expectations for corporate growth. Lower energy prices and stronger productivity provide reasons for optimism, but neither guarantees that inflation will return quickly to target.",
+        "The most useful framework for the coming week is to separate economic growth from shareholder returns. Strong demand can coexist with weaker valuations when financing costs rise or expected returns on investment fall."
+      ],
+      "callout": "Financial discipline remains central to evaluating growth in a higher-rate environment."
+    }
+  ],
+  "sources": [
+    {
+      "label": "AP — December 4 index closes",
+      "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+    },
+    {
+      "label": "AP — December 11 index closes",
+      "url": "https://apnews.com/article/33be69a04075b597a0b49321d8698ea1"
+    },
+    {
+      "label": "Treasury — December daily par yields",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve"
+    },
+    {
+      "label": "Fed — December 9 statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+    },
+    {
+      "label": "Fed — projections",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+      "label": "Fed — Warsh opening statement",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=6"
+    },
+    {
+      "label": "BLS — November CPI",
+      "url": "https://www.bls.gov/news.release/pdf/cpi.pdf#page=1"
+    },
+    {
+      "label": "Reuters — core CPI and claims",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612100843RTRSNEWSCOMBINED_KBN3XF1UV-OUSBS_1"
+    },
+    {
+      "label": "BLS — revised productivity",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+    },
+    {
+      "label": "TD Economics — weekly releases",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/recent.htm"
+    },
+    {
+      "label": "Adobe — earnings",
+      "url": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf#page=1"
+    },
+    {
+      "label": "Broadcom — SEC filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm"
+    },
+    {
+      "label": "Costco — earnings",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+    },
+    {
+      "label": "Reuters — AI market coverage",
+      "url": "https://www.fidelity.com/news/article/us-markets/202612111439RTRSNEWSCOMBINED_L6N47M10L_1"
+    },
+    {
+      "label": "WSJ — oil settlements",
+      "url": "https://www.wsj.com/business/energy-oil/oil-declines-robust-supply-expectations-likely-offset-mideast-conflict-68fef037"
+    },
+    {
+      "label": "December 4 oil contract references",
+      "url": "https://portfolio-terminal.com/blog/stock-market-week-in-review-december-4-2026"
+    },
+    {
+      "label": "WSJ — gold settlement",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd"
+    },
+    {
+      "label": "Reuters — week ahead",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-seek-balm-tech-earnings-after-rocky-week-2026-12-11/"
+    },
+    {
+      "label": "BLS — release calendar",
+      "url": "https://www.bls.gov/schedule/2026/"
+    },
+    {
+      "label": "Schaeffer’s — week ahead calendar",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/12/10/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "label": "Opening Bell Daily — earnings calendar",
+      "url": "https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026"
+    }
+  ]
+}
