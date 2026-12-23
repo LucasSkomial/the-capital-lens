@@ -1,0 +1,189 @@
+{
+  "title": "Wall Street Stages a Tech-Led Comeback as Oil and Treasury Yields Climb",
+  "date": "2026-12-19",
+  "deck": "U.S. stocks rebounded sharply during December 14–18, led by the Nasdaq, even as renewed Middle East shipping attacks sent oil prices higher and Treasury yields climbed. Resilient consumer spending and persistent inflation leave the Federal Reserve's next move in focus heading into Christmas week.",
+  "readTime": "8 min read",
+  "featured": true,
+  "tags": [
+    "Weekly Analysis",
+    "Equities",
+    "Artificial Intelligence",
+    "Federal Reserve",
+    "Inflation",
+    "Earnings",
+    "Commodities"
+  ],
+  "snapshot": [
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "change": "+3.33% wk | Broad buying reversed much of the early-week selloff",
+      "tone": "up"
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,888.18",
+      "change": "+5.51% wk | Technology and AI-related stocks led the rebound",
+      "tone": "up"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.19% wk | Broader gains lifted blue-chip shares",
+      "tone": "up"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+1.5% wk | Small caps participated but trailed the tech-led rally",
+      "tone": "up"
+    },
+    {
+      "name": "10Y Treasury",
+      "value": "4.98%",
+      "change": "+10 bps wk | Inflation concerns and renewed oil strength pressured bonds",
+      "tone": "up"
+    },
+    {
+      "name": "2Y Treasury",
+      "value": "4.81%",
+      "change": "+7 bps wk | Expectations of further Fed rate increases supported yields",
+      "tone": "up"
+    },
+    {
+      "name": "WTI Crude",
+      "value": "$81.25/bbl",
+      "change": "+5.2% wk | Tanker attacks renewed fears of supply disruption",
+      "tone": "up"
+    },
+    {
+      "name": "Brent Crude",
+      "value": "$90.02/bbl",
+      "change": "+6.2% wk | Middle East shipping risks lifted the global benchmark",
+      "tone": "up"
+    },
+    {
+      "name": "Gold (Feb. futures)",
+      "value": "$3,677.90/oz",
+      "change": "About -1.9% wk | Higher yields and a stronger dollar weighed on bullion",
+      "tone": "down"
+    }
+  ],
+  "quickTake": [
+    "Stocks staged a strong recovery: the S&P 500 gained 3.33%, the Nasdaq 5.51%, the Dow 1.19% and the Russell 2000 approximately 1.5% over the week.",
+    "The Nasdaq's leadership reflected renewed demand for beaten-down technology shares, but Micron's post-earnings decline exposed continuing concerns about future AI-related growth.",
+    "The 10-year Treasury yield rose 10 basis points to 4.98%, while the 2-year increased 7 basis points to 4.81%. The Federal Reserve's policy rate remained at 4.00%–4.25% following its December 9 hike.",
+    "November producer prices fell 0.1% month over month, yet services prices increased 0.5%. Retail sales were flat overall, while the retail control group rose 0.7%.",
+    "WTI and Brent futures climbed 5.2% and 6.2%, respectively, after attacks on oil tankers heightened geopolitical risk. February gold futures settled at $3,677.90, approximately 1.9% below the previous Friday's reported futures quote.",
+    "Wednesday's November PCE inflation report and third estimate of third-quarter GDP are the major scheduled U.S. economic catalysts before the Christmas holiday."
+  ],
+  "sections": [
+    {
+      "heading": "1. The Week in One Sentence",
+      "body": [
+        "Wall Street recovered from a difficult start to the week as investors returned to technology and consumer discretionary shares, but climbing oil prices and bond yields prevented the rebound from becoming an unqualified all-clear for markets.",
+        "The S&P 500 finished Friday at 7,301.33, rising 3.33% over the week. The Nasdaq Composite advanced 5.51%, the Dow Jones Industrial Average gained 1.19%, and the Russell 2000 increased approximately 1.5%. The S&P 500 had approached a 12% decline from its record earlier in the week, but ended Friday about 6.6% below that high.",
+        "What stands out is the size of the reversal. Reuters reported that the S&P 500 rose 5.9% and the Nasdaq 7.7% across the final three trading sessions. A rebound this large demonstrates how quickly sentiment can shift after an extended selloff, without necessarily resolving the underlying concerns that caused it."
+      ],
+      "callout": "My takeaway: the recovery is meaningful, but a rally driven partly by investors returning to oversold stocks still needs confirmation from earnings and the broader economy."
+    },
+    {
+      "heading": "2. Technology Leads the Recovery",
+      "body": [
+        "Technology was the defining equity theme. Semiconductor shares rebounded strongly during the middle of the week, helping the Nasdaq outperform both the Dow and smaller companies. The recovery illustrates the influence that the largest growth stocks continue to have on major U.S. market indexes.",
+        "Friday offered a more nuanced picture than the weekly headline suggests. Micron's warning about challenges affecting certain memory products weighed on chip stocks, yet gains elsewhere in technology and consumer discretionary shares supported the broader market. All 11 S&P 500 sectors advanced Friday, according to Reuters, a constructive sign that buying was not limited to a single industry that day.",
+        "The next test is whether market leadership can become more durable. AI-related revenue growth can support higher valuations, but investors also need to assess margins, capital expenditure requirements, customer demand and the cash businesses can generate from their investments. Strong technology returns alone are not proof that those questions have been answered."
+      ]
+    },
+    {
+      "heading": "3. Treasury Yields Rise as the Fed Stays Focused on Inflation",
+      "body": [
+        "Despite the equity rebound, the Treasury market moved in a direction that can create headwinds for stock valuations. The 10-year Treasury yield rose from 4.88% on December 11 to 4.98% on December 18. The 2-year yield moved from 4.74% to 4.81%. The difference between the two maturities widened from 14 to 17 basis points.",
+        "The Federal Reserve raised its policy rate by 25 basis points on December 9 to a range of 4.00%–4.25%. This week's economic releases and comments by policymakers reinforced the possibility of further tightening in 2027, although the actual path remains dependent on incoming data.",
+        "Higher short-term yields reflect expectations for monetary policy, while longer-term yields also reflect economic growth, inflation and the compensation investors demand to hold longer-dated debt. When yields rise, companies face potentially higher borrowing costs, and the present value of distant future earnings can decline. This is particularly relevant for highly valued growth companies and businesses with substantial financing needs."
+      ],
+      "callout": "A rising stock market and rising bond yields can coexist, but sustained increases in financing costs make earnings growth and valuation discipline more important."
+    },
+    {
+      "heading": "4. Inflation and Consumer Spending Send Mixed Signals",
+      "body": [
+        "On Tuesday, the Bureau of Labor Statistics reported that November producer prices fell 0.1% from October but remained 5.7% above a year earlier. Goods prices declined 1.4%, whereas services prices increased 0.5%. Excluding food, energy and trade services, the producer price index increased 0.4% for the month.",
+        "Wednesday's retail sales report showed November spending at retail and food service businesses was virtually unchanged at $748.7 billion. Falling gasoline receipts contributed to the flat headline reading. The retail control group, which excludes automobiles, gasoline, building materials and food services, grew 0.7%, a more encouraging sign for underlying consumer spending.",
+        "There were also signs of softer business momentum. S&P Global's preliminary composite purchasing managers' index declined from 53.7 in November to 51.3 in December. A reading above 50 signals expansion, but the decline suggests that activity was growing more slowly.",
+        "Together, these releases present a difficult policy balance. Consumers remain willing to spend, even as business growth moderates and some categories of inflation remain stubborn. The Fed must evaluate whether its recent hikes will bring inflation under control without putting unnecessary pressure on economic activity."
+      ]
+    },
+    {
+      "heading": "5. Earnings: Micron, Nike and Carnival",
+      "body": [
+        "Micron reported fiscal first-quarter results after Thursday's close, with revenue of $63.61 billion and adjusted earnings of $39.93 per diluted share. Management reported record results and anticipated another strong quarter. Nevertheless, the stock fell Friday as investors assessed restrictions on exports, weaker demand in China and regulatory challenges affecting some products. The reaction is a reminder that even exceptional reported growth may not meet the expectations embedded in a company's share price.",
+        "Nike's fiscal second-quarter results reflected a different problem: the challenge of restoring demand and improving margins during a business turnaround. Revenue of $11.0 billion missed expectations, and the company reported pronounced weakness in Greater China. Nike shares declined 6.6% Friday. Investors will be looking for evidence that its strategic changes can improve sales quality and profitability.",
+        "Carnival provided a contrasting consumer-sector signal. Shares gained 6.5% Friday after the cruise operator reported encouraging advance bookings and raised its dividend by 33%, according to the Associated Press. While not representative of every consumer business, the update illustrated how company-specific demand and pricing trends can produce very different outcomes within the same broad sector."
+      ],
+      "callout": "The week's earnings lesson: the market rewards a credible path to future profits, not simply a strong headline number."
+    },
+    {
+      "heading": "6. Oil Rebounds as Shipping Risks Return",
+      "body": [
+        "Energy prices were one of the clearest sources of renewed inflation risk. WTI crude futures settled Friday at $81.25 per barrel, up 5.2% over the week, while Brent finished at $90.02 per barrel, up 6.2%, according to Dow Jones Newswires.",
+        "Reports of attacks on tankers in the Middle East increased concern about shipping security and the potential for disruption to oil supplies. At the same time, crude exports remained resilient, and expectations for ample supply in 2027 offered a counterweight to the geopolitical risk premium.",
+        "Higher oil prices can feed into gasoline, transportation and production costs. That does not mean a single week's increase will immediately appear in inflation reports, but persistent energy strength could make the Fed's task more difficult and squeeze margins for businesses that cannot pass higher costs on to customers."
+      ]
+    },
+    {
+      "heading": "7. Gold and the Global Interest Rate Picture",
+      "body": [
+        "February gold futures settled at $3,677.90 per ounce Friday, about 1.9% below the $3,749.20 futures price reported during the previous Friday's U.S. closing session. The weekly comparison is approximate because the earlier quotation is not independently identified as an exchange settlement. The stronger dollar and expectations of additional rate increases weighed on the metal.",
+        "Gold does not generate coupon income or interest. As yields rise, holding interest-bearing assets can become relatively more attractive. This week's decline therefore illustrates why a traditional defensive asset can fall even when geopolitical tensions increase.",
+        "Interest-rate decisions abroad reinforced the theme of restrictive monetary policy. The European Central Bank raised rates Thursday, while the Bank of Japan also tightened on Friday. The Bank of England instead held its policy rate steady. Divergent central-bank decisions can affect currency markets, borrowing costs and internationally exposed companies."
+      ]
+    },
+    {
+      "heading": "8. Consumer Confidence Improves, but Uncertainty Remains",
+      "body": [
+        "The University of Michigan's final December consumer sentiment reading rose to 56.4 from 51.5 in November, exceeding the preliminary December estimate of 55.7. One-year inflation expectations eased to 3.5% from 3.7%, and five-year expectations declined to 3.2% from 3.3%.",
+        "Improving sentiment is helpful for an economy that depends heavily on household spending, but the survey still reflects considerable concern about inflation. Holiday discounts may support near-term demand without resolving the longer-term pressure that higher prices place on purchasing power.",
+        "The practical question for markets is whether households can sustain spending after the holidays, particularly as financing costs remain high. Monitoring real consumption, rather than just nominal sales growth, will help distinguish increased purchasing activity from the effects of higher prices."
+      ]
+    },
+    {
+      "heading": "9. What to Watch Next Week: December 21–25",
+      "body": [
+        "Wednesday, December 23, at 8:30 a.m. ET: the Bureau of Economic Analysis is scheduled to publish November personal income and outlays, including PCE inflation, and the third estimate of third-quarter GDP. Core PCE, which excludes food and energy, will be especially important for assessing whether underlying inflation is moving toward the Fed's target.",
+        "Thursday, December 24: the NYSE is scheduled to close at 1:00 p.m. ET for Christmas Eve. U.S. equity markets are closed Friday, December 25, for Christmas Day. Reduced participation around the holiday may amplify market moves, so price action should be interpreted with liquidity in mind.",
+        "Beyond the economic calendar, I will be watching whether the Nasdaq's rebound attracts continued buying, whether the 10-year yield moves above 5%, and whether shipping developments sustain the recent oil-price increase. Those three themes will help assess whether improving equity sentiment is consistent with the broader economic backdrop."
+      ],
+      "callout": "The key scheduled catalyst is Wednesday morning's PCE release, not a normal-length Friday trading session."
+    },
+    {
+      "heading": "10. The Bottom Line",
+      "body": [
+        "The week ended on a much stronger note than it began. A rebound in technology helped lift the major stock indexes, consumer spending remained resilient beneath a flat retail sales headline, and the recovery extended across every major S&P 500 sector Friday.",
+        "However, rising Treasury yields, renewed energy risks and mixed corporate results show that investors have not escaped the challenges facing the market heading into 2027. In my view, the most useful distinction is between a recovery in stock prices and a sustained improvement in the fundamentals that justify those prices.",
+        "Next week's inflation data will provide another opportunity to evaluate that distinction. Until then, the evidence suggests cautious optimism about the equity rebound alongside continued attention to valuations, monetary policy and the cost of capital."
+      ],
+      "callout": "Market snapshot methodology: equity price returns are measured from the December 11 close to the December 18 close, Treasury changes use daily constant-maturity yields, and crude uses reported benchmark futures settlements. Gold uses the February 2027 futures settlement on December 18 and an approximate prior-Friday comparison. Data and scheduled events reflect information available through Friday, December 18, 2026."
+    }
+  ],
+  "sources": [
+    {"label": "Associated Press — December 18 index closes and weekly returns", "url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac"},
+    {"label": "Reuters — Friday's stock rally, sector breadth and weekly returns", "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"},
+    {"label": "Associated Press — Carnival, Nike and international central bank decisions", "url": "https://apnews.com/article/a75a8821396d828af35003cb0aafb3b7"},
+    {"label": "U.S. Treasury — Daily Treasury interest rate data", "url": "https://home.treasury.gov/"},
+    {"label": "Advisor Perspectives — Treasury yield snapshot, December 11", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026?firm=vettafi-advisor-perspectives"},
+    {"label": "Advisor Perspectives — Treasury yield snapshot, December 18", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026?topic=market-indicators"},
+    {"label": "Federal Reserve — December 9 FOMC policy statement", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"},
+    {"label": "Bureau of Labor Statistics — November producer price index", "url": "https://www.bls.gov/news.release/archives/ppi_12152026.pdf"},
+    {"label": "U.S. Census Bureau — November retail sales report", "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"},
+    {"label": "Reuters — Retail sales, control group and December flash PMI", "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/"},
+    {"label": "Reuters — December consumer sentiment and inflation expectations", "url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/"},
+    {"label": "SEC — Micron fiscal 2027 first-quarter earnings release", "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"},
+    {"label": "Nike — Fiscal 2027 second-quarter earnings release", "url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results"},
+    {"label": "Dow Jones Newswires — Oil futures settlements and weekly changes", "url": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4"},
+    {"label": "Reuters — Oil and Middle East tanker attacks", "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/"},
+    {"label": "Reuters — Gold futures and rate expectations, December 18", "url": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/"},
+    {"label": "Reuters — Gold futures comparison, December 11", "url": "https://www.reuters.com/world/india/gold-heads-weekly-loss-firm-dollar-fed-tightening-outlook-2026-12-11/"},
+    {"label": "BEA — Economic release calendar", "url": "https://www.bea.gov/news/schedule?full=1"},
+    {"label": "NYSE Group — 2026 holiday and early closing calendar", "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"}
+  ]
+}
